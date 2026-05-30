@@ -1,4 +1,4 @@
-package com.example.ecomerce.model;
+package com.example.ecommerce.model;
 
 import jakarta.persistence.*;
 import lombok.Data;

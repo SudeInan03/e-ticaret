@@ -1,4 +1,4 @@
-package com.example.ecomerce.dto;
+package com.example.ecommerce.dto;
 
 import lombok.Data;
 

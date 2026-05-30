@@ -1,11 +1,14 @@
-package com.example.ecomerce.controller;
+package com.example.ecommerce.controller;
 
-import com.example.ecomerce.dto.UserRegisterDto;
-import com.example.ecomerce.service.UserService;
+import com.example.ecommerce.dto.UserRegisterDto;
+import com.example.ecommerce.service.UserService;
 import org.springframework.web.bind.annotation.*;
+
+import java.util.Map;
 
 @RestController
 @RequestMapping("/api/auth")
+@CrossOrigin(origins = "*")
 public class AuthController {
 
     private final UserService userService;
@@ -15,12 +18,12 @@ public class AuthController {
     }
 
     @PostMapping("/register")
-    public String register(@RequestBody UserRegisterDto dto) {
+    public Map<String, Object> register(@RequestBody UserRegisterDto dto) {
         return userService.registerUser(dto);
     }
 
     @PostMapping("/login")
-    public String login(@RequestParam String username, @RequestParam String password) {
+    public Map<String, Object> login(@RequestParam String username, @RequestParam String password) {
         return userService.loginUser(username, password);
     }
 }

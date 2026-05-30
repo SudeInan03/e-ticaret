@@ -1,4 +1,4 @@
-package com.example.ecomerce.model;
+package com.example.ecommerce.model;
 
 import jakarta.persistence.Column;
 import jakarta.persistence.Entity;
@@ -11,7 +11,7 @@ import lombok.Data;
 @Entity
 @Table(name = "users")
 @Data
-public class user {
+public class User {
 
     @Id
     @GeneratedValue(strategy = GenerationType.IDENTITY)
@@ -24,4 +24,6 @@ public class user {
     private String password;
 
     private String email;
+
+    private String role = "USER"; // Varsayılan rol: USER
 }
