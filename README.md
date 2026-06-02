@@ -25,3 +25,6 @@ Proje, kurumsal standartlara uygun olarak 4 temel katmandan oluşmaktadır:
 * **Swagger API Test Arayüzü:** [http://localhost:8080/swagger-ui/index.html](http://localhost:8080/swagger-ui/index.html)
 * **Müşteri Web Arayüzü:** [http://localhost:8080](http://localhost:8080)
 * **H2 Veri Tabanı Paneli:** [http://localhost:8080/h2-console](http://localhost:8080/h2-console)
+
+## Proje Raporu
+https://1drv.ms/w/c/8144df8985bfc82a/IQDLLjCFRxFNT5sIaFDgkYeTAVSWo2ajkvwcFDmDzn-L8s4?e=aHAIJj
